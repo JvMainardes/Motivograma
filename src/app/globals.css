@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-surface-900 text-white antialiased;
+  font-feature-settings: "ss01" 1, "ss02" 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.glass {
+  @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-neon-cyan via-neon-violet to-neon-magenta bg-clip-text text-transparent;
+}
+
+.section-title {
+  @apply text-3xl sm:text-4xl font-semibold;
+}
+
+.section-subtitle {
+  @apply text-base sm:text-lg text-white/70;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-neon-cyan via-neon-violet to-neon-magenta px-6 py-3 text-sm sm:text-base font-semibold text-surface-900 shadow-glow transition hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-neon-cyan;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm sm:text-base font-semibold text-white/90 transition hover:border-white/60 hover:bg-white/5 focus:outline-none focus-visible:ring-2 focus-visible:ring-neon-violet;
+}
+
+.card-hover {
+  @apply transition duration-300 hover:-translate-y-1 hover:shadow-card;
+}
+
+.floating-orb {
+  background: radial-gradient(circle, rgba(86,243,255,0.3), rgba(124,92,255,0.1), transparent 65%);
+  filter: blur(10px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-animate {
+    animation: none !important;
+    transition: none !important;
+  }
+}
